@@ -523,6 +523,28 @@ dfn { font-style: normal; font-weight: 700; }
   font-size: 22px;
 }
 
+.diagram {
+  margin: 1.2rem 0 1.45rem;
+}
+
+.diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-radius: 0.6rem;
+}
+
+.diagram figcaption {
+  margin-top: 0.45rem;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+
 .date-index { margin-top: 0.8rem; }
 
 .day-card {
@@ -646,6 +668,7 @@ dfn { font-style: normal; font-weight: 700; }
   .vocab,
   .trap,
   .note,
+  .diagram,
   .compare tr,
   .day-card { break-inside: avoid; }
   a { text-decoration: underline; }
