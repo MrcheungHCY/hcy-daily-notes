@@ -527,7 +527,8 @@ dfn { font-style: normal; font-weight: 700; }
   margin: 1.2rem 0 1.45rem;
 }
 
-.diagram img {
+.diagram img,
+.diagram video {
   display: block;
   width: 100%;
   height: auto;
