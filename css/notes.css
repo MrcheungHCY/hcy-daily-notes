@@ -281,6 +281,10 @@ h3 { scroll-margin-top: 18rem; }
 #unique { --edge: #1f6fd6; }
 #compounds { --edge: #c2410c; }
 #vocabulary { --edge: #7c3aed; }
+#revise { --edge: #dc2626; }
+#core { --edge: #1f6fd6; }
+#phrases { --edge: #15803d; }
+#traps { --edge: #c2410c; }
 
 .prose { max-width: 42em; }
 
